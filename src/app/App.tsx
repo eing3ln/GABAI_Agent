@@ -335,7 +335,7 @@ function LoginPage({ role, username, password, showPassword, loginError, onUsern
       <div className="w-full max-w-sm">
         <div className="text-center mb-8">
           <div className="w-14 h-14 bg-primary rounded-2xl flex items-center justify-center mx-auto mb-4 shadow-lg shadow-primary/30">
-            <GraduationCap className="w-8 h-8 text-white" />
+               <img src="gabai-logo-white.png" alt="GabAI" className="w-8 h-8 rounded-lg object-contain"/>
           </div>
           <h1 className="text-2xl font-bold text-white">Sign In</h1>
           <p className="text-white/50 text-sm mt-1">Signing in as <span className="text-primary font-semibold capitalize">{role}</span></p>
@@ -385,7 +385,7 @@ function LearnerLayout({ currentPage, onNavigate, onSignOut, rightPanelProps, ch
         <div className="px-4 py-5 border-b border-white/10">
           <div className="flex items-center gap-2.5">
             <div className="w-8 h-8 bg-primary rounded-lg flex items-center justify-center flex-shrink-0">
-              <GraduationCap className="w-5 h-5 text-white" />
+                 <img src="gabai-logo-white.png" alt="GabAI" className="w-8 h-8 rounded-lg object-contain"/>
             </div>
             <div>
               <p className="text-white text-sm font-bold leading-none">GABAI</p>
